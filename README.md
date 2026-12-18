@@ -939,7 +939,7 @@ A virtual environment is strongly recommended.
 ## 1. Clone the repository
 
 ```bash
-git clone https://github.com/vidhipatel2327/evidence-x.git
+git clone https://github.com/harnishpatelweb/evidence-x.git
 ```
 
 Move into the project:
